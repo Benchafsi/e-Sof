@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|c:\\users\\vergil\\desktop\\e-sof\\e-sof-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|c:\\users\\vergil\\desktop\\e-sof\\e-sof-api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|c:\\users\\vergil\\desktop\\e-sof\\e-sof-api\\e-sof-api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|solutionrelative:e-sof-api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|c:\\users\\vergil\\desktop\\e-sof\\e-sof-api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|c:\\users\\vergil\\desktop\\e-sof\\e-sof-api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|c:\\users\\vergil\\desktop\\e-sof\\e-sof-api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|solutionrelative:controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|c:\\users\\vergil\\desktop\\e-sof\\e-sof-api\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|solutionrelative:models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|c:\\users\\vergil\\desktop\\e-sof\\e-sof-api\\data\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|solutionrelative:data\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|c:\\users\\vergil\\desktop\\e-sof\\e-sof-api\\data\\eshopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|solutionrelative:data\\eshopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Migrations\\20251029150006_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251029150006_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|c:\\users\\vergil\\desktop\\e-sof\\e-sof-api\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|c:\\users\\vergil\\desktop\\e-sof\\e-sof-api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|c:\\users\\vergil\\desktop\\e-sof\\e-sof-api\\services\\productsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|solutionrelative:services\\productsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|c:\\users\\vergil\\desktop\\e-sof\\e-sof-api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72F9C349-0C38-47AB-ACD3-3CDFCDC04B78}|E-Sof-Api.csproj|solutionrelative:weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T18:47:48.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "E-Sof-Api.http",
+              "DocumentMoniker": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\E-Sof-Api.http",
+              "RelativeDocumentMoniker": "E-Sof-Api.http",
+              "ToolTip": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\E-Sof-Api.http",
+              "RelativeToolTip": "E-Sof-Api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-29T12:16:57.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20251029150006_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Migrations\\20251029150006_Initial.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251029150006_Initial.cs",
+              "ToolTip": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Migrations\\20251029150006_Initial.cs",
+              "RelativeToolTip": "Migrations\\20251029150006_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T15:00:06.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DatabaseSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Data\\DatabaseSeeder.cs",
+              "RelativeDocumentMoniker": "Data\\DatabaseSeeder.cs",
+              "ToolTip": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Data\\DatabaseSeeder.cs",
+              "RelativeToolTip": "Data\\DatabaseSeeder.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAEwBEAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T14:49:33.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-29T14:46:35.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-29T14:46:30.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EShopDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Data\\EShopDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\EShopDbContext.cs",
+              "ToolTip": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Data\\EShopDbContext.cs",
+              "RelativeToolTip": "Data\\EShopDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswBcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T11:53:59.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductsService.cs",
+              "DocumentMoniker": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Services\\ProductsService.cs",
+              "RelativeDocumentMoniker": "Services\\ProductsService.cs",
+              "ToolTip": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Services\\ProductsService.cs",
+              "RelativeToolTip": "Services\\ProductsService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAywBAAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T11:52:17.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAYwEkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T11:51:13.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T11:38:29.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T11:30:29.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Models\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Models\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Models\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "Models\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T11:27:08.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\WeatherForecast.cs",
+              "RelativeToolTip": "WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T11:26:23.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Vergil\\Desktop\\e-Sof\\E-Sof-Api\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAADsAAAAAAAAAAAAUwEIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T11:26:01.997Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

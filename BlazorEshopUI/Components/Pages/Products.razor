@@ -1,0 +1,67 @@
+﻿@page "/Products"
+@using BlazorEshopUI.Models
+@using MudBlazor
+@inject HttpClient Http
+
+<h3>Products</h3>
+
+<MudGrid Spacing="3">
+    @if (products == null)
+    {
+        <MudText>Loading products...</MudText>
+    }
+    else if (!products.Any())
+    {
+        <MudText>No products available.</MudText>
+    }
+    else
+    {
+        @foreach (var product in products)
+        {
+            <MudItem xs="12" sm="6" md="4" lg="3">
+                <MudCard>
+                    <MudCardMedia Image="@GetProductImage(product)" Height="180" />
+                    <MudCardContent>
+                        <MudText Typo="Typo.h6">@product.Name</MudText>
+                        <MudText Typo="Typo.subtitle2" >@product.Description</MudText>
+                        <MudText Typo="Typo.subtitle1" Class="mt-1" Bold="true">@($"${product.Price:F2}")</MudText>
+
+                        @* <MudChipSet Class="mt-2" Color="Color.Primary" Variant="Variant.Filled" MultiSelection="false">
+                            @foreach (var color in product.Colors ?? new List<string>())
+                            {
+                                <MudChip>@color</MudChip>
+                            }
+                        </MudChipSet> *@
+                    </MudCardContent>
+                </MudCard>
+            </MudItem>
+        }
+    }
+</MudGrid>
+
+@code {
+    private List<Product> products;
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            products = await Http.GetFromJsonAsync<List<Product>>("http://localhost:5095/api/products");
+        }
+        catch (Exception ex)
+        {
+            // Handle errors (log or show message)
+            Console.Error.WriteLine($"Error fetching products: {ex.Message}");
+            products = new List<Product>(); // prevent crash by showing empty list
+        }
+    }
+
+    private string GetProductImage(Product product)
+    {
+        if (product.ImageUrls != null && product.ImageUrls.Count > 0)
+        {
+            return product.ImageUrls[0];
+        }
+        return "https://via.placeholder.com/600x400?text=No+Image";
+    }
+}
